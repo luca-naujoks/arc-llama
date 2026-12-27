@@ -6,6 +6,10 @@
 This repo just builds an AOT Compiled version of the official `ghcr.io/ggml-org/llama.cpp:server-intel`
 I pre compile the Intel Arc 380 Kernel so the container doesn't have to do it on boot or when the neo cache is invalidated.
 
+## Benefits
+- No GPU Kernel Compilation inside the Container
+- Smaller Image Size than the official images (missing development One API Layer)
+
 ## When Can you use this OCI Image?
 Only if you have an Intel Arc 380 Card you want to run LLama.cpp with the SYCL Backend on.
 
